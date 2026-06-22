@@ -1,14 +1,23 @@
 # Windows-Service-Process-Monitoring-Agent
 
-Simple Windows Service & Process Monitoring Agent
+An agent/Application used to detect various process anomalies, weak and exploitable files & suspicoius parent-child file system used in malware execution
 
-Workflow:
+Workflow of the Agent:
 start -> enumerate processes & services -> analyze process tree -> audit startup
 services -> detect anomalous processes -> generate alerts -> export text report
 
-Run from Administrator PowerShell for best results:
-    python .\windows_monitor_agent.py
+# Below is the instructions to initialize and execute the agent:
 
-Install requirements:
-    python -m pip install psutil wmi pywin32
+1. Setup up the source code in a folder where a report can be generated later in the same folder
+
+2. Installtion requirements:
+    py -m pip install psutil wmi pywin32
+
+3. Run from Administrator PowerShell for best results (any IDE supporting python also recommended):
+    py .\windows_monitor_agent.py
+
+4. report will be generated in the folder. To view report in IDE or powershell, enter:
+     
+
+
 
