@@ -18,7 +18,8 @@ services -> detect anomalous processes -> generate alerts -> export text report
 
 4. The report will be generated in the folder as:
         report\detection-report-[Hostname]-[Date]-[Timestamp].txt
-   To view report in IDE or powershell, enter:
+   
+6. To view report in IDE or powershell, enter:
    start report\detection-report-[Hostname]-[Date]-[Timestamp].txt
      
 
