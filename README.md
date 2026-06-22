@@ -16,7 +16,10 @@ services -> detect anomalous processes -> generate alerts -> export text report
 3. Run from Administrator PowerShell for best results (any IDE supporting python also recommended):
     py .\windows_monitor_agent.py
 
-4. report will be generated in the folder. To view report in IDE or powershell, enter:
+4. The report will be generated in the folder as:
+        report\detection-report-[Hostname]-[Date]-[Timestamp].txt
+   To view report in IDE or powershell, enter:
+   start report\detection-report-[Hostname]-[Date]-[Timestamp].txt
      
 
 
