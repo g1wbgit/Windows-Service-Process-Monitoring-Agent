@@ -1,6 +1,5 @@
 # Windows-Service-Process-Monitoring-Agent
 
-r"""
 Simple Windows Service & Process Monitoring Agent
 
 Workflow:
@@ -12,4 +11,4 @@ Run from Administrator PowerShell for best results:
 
 Install requirements:
     python -m pip install psutil wmi pywin32
-"""
+
